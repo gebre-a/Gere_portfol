@@ -1,18 +1,18 @@
 {
   "name": "my-tailwind-react-app",
   "version": "0.0.0",
+  "homepage": "https://gebre-a.github.io/Gere_portfol",
   "private": true,
   "type": "module",
   "scripts": {
     "predeploy": "npm run build",
-    "deploy": "gh-pages -d dist",
+    "deploy": "gh-pages -d build",
     "build": "vite build",
     "start": "vite",
     "dev": "vite",
     "lint": "eslint",
     "preview": "vite preview"
   },
-  "homepage": "https://gebre-a.github.io/Gere_portfol",
   "dependencies": {
     "lucide-react": "^0.540.0",
     "react": "^18.0.0",
