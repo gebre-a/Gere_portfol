@@ -12,7 +12,7 @@
     "lint": "eslint",
     "preview": "vite preview"
   },
-  "homepage": "https://gebre-a.github.io/Gere_portfolio",
+  "homepage": "https://gebre-a.github.io/Gere_portfol",
   "dependencies": {
     "lucide-react": "^0.540.0",
     "react": "^18.0.0",
