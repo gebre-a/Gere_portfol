@@ -1,0 +1,29 @@
+{
+  "name": "my-tailwind-react-app",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist",
+    "build": "vite build",
+    "start": "vite",
+    "dev": "vite",
+    "lint": "eslint",
+    "preview": "vite preview"
+  },
+  "homepage": "https://gebre-a.github.io/Gere_portfolio",
+  "dependencies": {
+    "lucide-react": "^0.540.0",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.2.0",
+    "autoprefixer": "^10.4.2",
+    "gh-pages": "^6.3.0",
+    "postcss": "^8.4.6",
+    "tailwindcss": "^3.0.23",
+    "vite": "^7.1.1"
+  }
+}
